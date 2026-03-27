@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-info">
+                <div class="avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                    <h1>Data Science Assistant</h1>
+                    <p class="status">Online & Ready</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" title="Settings"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+            </div>
+        </header>
+
+        <main class="chat-box" id="chat-box">
+            <div class="message bot-message">
+                <div class="message-content">
+                    Hello there! 👋 I am your Data Science Assistant. I can help with concepts, coding (Python, SQL, R), Machine Learning, exams, and projects. How can I help you today?
+                </div>
+                <div class="message-time">Just now</div>
+            </div>
+        </main>
+
+        <footer class="chat-input-area">
+            <button class="icon-btn" id="attach-btn" title="Attach dataset"><i class="fa-solid fa-paperclip"></i></button>
+            <input type="text" id="user-input" placeholder="Ask a data science question..." autocomplete="off" autofocus>
+            <button class="send-btn" id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
